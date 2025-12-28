@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GSAP Lab ✨
 
-## Getting Started
+A comprehensive collection of GSAP animation patterns and techniques for design engineers. Built with Next.js, GSAP, and Tailwind CSS.
 
-First, run the development server:
+## 🎯 What's Inside
+
+### Text Reveal Animations (21 effects)
+- Word by word reveals
+- Character animations with 3D effects
+- SplitText masking techniques
+- Typewriter, glitch, and scramble effects
+- Perspective and rotation reveals
+- Blur, scale, and skew animations
+
+### Image Reveal Animations (8 effects)
+- Directional reveals (top, bottom, left, right)
+- Center-out expansions (horizontal & vertical)
+- Diagonal sweeps
+- Circular clip-path reveals
+- Smooth scale and opacity transitions
+
+### Scroll-Based Animations (7 effects)
+- Parallax scrolling with multiple layers
+- Horizontal scroll gallery
+- Pin and transform animations
+- Scroll progress indicators
+- Zoom on scroll effects
+- 3D rotation tied to scroll
+- Multiple transform types
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the animations.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/
+├── (pages)/
+│   ├── text/          # Text reveal animations
+│   ├── image/         # Image reveal effects
+│   └── scroll/        # Scroll-based animations
+├── components/
+│   ├── text-reveals/  # Text animation components
+│   ├── image-reveals/ # Image reveal components
+│   └── scroll-animations/ # Scroll effect components
+└── layout.jsx
+```
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Next.js 16** - React framework
+- **GSAP 3** - Animation library
+- **SplitText** - Text splitting for animations
+- **ScrollTrigger** - Scroll-based animations
+- **Tailwind CSS** - Styling
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- ✅ 36+ unique animation patterns
+- ✅ Fully responsive
+- ✅ Scroll-triggered animations
+- ✅ Reusable components
+- ✅ Clean, organized code
+- ✅ Sticky footer reveal effect
 
-## Deploy on Vercel
+## 📝 License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+MIT
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🙏 Credits
+
+Made by [krishnacelupuri.com](https://krishnacelupuri.com/)
+
+---
+
+**CRAFT** - A resource for design engineers to explore and learn GSAP animations.
